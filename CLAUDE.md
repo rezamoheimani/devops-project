@@ -23,3 +23,5 @@
 - [x] Added `.gitignore` and made the first commit
 - [x] Connected to GitHub (rezamoheimani/devops-project) and pushed `main`
 - [x] Created `.github/workflows/docker.yml` (builds the image on push to `main`)
+- [x] Pushed the workflow; first GitHub Actions run passed
+- [x] Upgraded `actions/checkout` from v4 to v5 (fixes Node.js 20 warning)
