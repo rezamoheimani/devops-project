@@ -20,4 +20,5 @@
 - [x] Ran `ls` inside the container with `docker exec`
 - [x] Removed `myapp` with `docker rm -f` (Docker basics done)
 - [x] Ran `git init` and renamed the branch to `main`
-- [x] Added `.gitignore` and made the first commit (local only, no remote yet)
+- [x] Added `.gitignore` and made the first commit
+- [x] Connected to GitHub (rezamoheimani/devops-project) and pushed `main`
