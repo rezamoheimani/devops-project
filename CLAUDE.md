@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 ## About me
-- I am Reza, learning Docker, GitLab CI and Terraform on Azure, for working-student job applications.
+- I am Reza, learning Docker, GitHub Actions and Terraform on Azure, for working-student job applications.
 
 ## How to teach me
 - Teach one small step at a time: explain in 2-3 plain sentences, give the exact command, state the expected output, then wait.
