@@ -22,3 +22,4 @@
 - [x] Ran `git init` and renamed the branch to `main`
 - [x] Added `.gitignore` and made the first commit
 - [x] Connected to GitHub (rezamoheimani/devops-project) and pushed `main`
+- [x] Created `.github/workflows/docker.yml` (builds the image on push to `main`)
